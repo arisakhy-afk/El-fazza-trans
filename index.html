@@ -6,6 +6,7 @@
 
     <!-- ==================== META SEO UTAMA ==================== -->
     <title>EL FAZZA TRANS – Travel Cilacap Kroya Door to Door PP | Jabodetabek, Bandung, Semarang, Surabaya</title>
+    <meta name="title" content="EL FAZZA TRANS – Travel Cilacap Kroya Door to Door PP | Jabodetabek, Bandung, Semarang, Surabaya">
     <meta name="description" content="Jasa travel Cilacap & Kroya door to door PP antar jemput depan rumah. Melayani rute Cilacap ke Jabodetabek, Bandung, Semarang, Surabaya, Jogja, Purwokerto & Bandara YIA. WA 0858-6913-3332.">
     <meta name="keywords" content="travel cilacap, travel kroya, travel gentasari, carter mobil cilacap, travel cilacap jakarta, travel cilacap jabodetabek, travel cilacap bandung, travel cilacap semarang, travel cilacap surabaya, travel cilacap jogja, el fazza trans">
     <meta name="author" content="EL FAZZA TRANS">
@@ -96,6 +97,7 @@
         }
     </script>
     <style>
+        /* Efek Metallic Gold & Glassmorphism */
         .gold-gradient-text {
             background: linear-gradient(135deg, #FDE08D 0%, #D4AF37 50%, #F5C451 100%);
             -webkit-background-clip: text;
@@ -110,14 +112,14 @@
             box-shadow: 0 14px 30px -5px rgba(212, 175, 55, 0.65);
         }
         .glass-card {
-            background: rgba(15, 33, 66, 0.58);
+            background: rgba(15, 33, 66, 0.55);
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
             border: 1px solid rgba(212, 175, 55, 0.35);
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
         }
         .glass-input {
-            background: rgba(4, 9, 20, 0.7);
+            background: rgba(4, 9, 20, 0.65);
             border: 1px solid rgba(212, 175, 55, 0.25);
             color: #f8fafc;
         }
@@ -126,10 +128,12 @@
             box-shadow: 0 0 0 2px rgba(245, 196, 81, 0.25);
             outline: none;
         }
+        /* Warna ikon kalender date input di tema gelap */
         input[type="date"]::-webkit-calendar-picker-indicator {
             filter: invert(1) sepia(1) saturate(5) hue-rotate(10deg);
             cursor: pointer;
         }
+        /* Smooth FAQ Accordion */
         details > summary {
             list-style: none;
         }
@@ -144,11 +148,11 @@
 <body class="bg-navy-950 text-slate-200 font-sans antialiased selection:bg-gold-500 selection:text-navy-950">
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/6285869133332?text=Halo%20EL%20FAZZA%20TRANS,%20saya%20ingin%20pesan%20travel%20eksekutif"
-       target="_blank"
+    <a href="https://wa.me/6285869133332?text=Halo%20EL%20FAZZA%20TRANS,%20saya%20ingin%20pesan%20travel%20eksekutif" 
+       target="_blank" 
        class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-extrabold px-4 py-3 rounded-full shadow-2xl border border-emerald-300/40 flex items-center gap-2.5 transition-transform hover:scale-105">
         <i class="fab fa-whatsapp text-2xl"></i>
-        <span class="text-xs md:text-sm">WhatsApp</span>
+        <span class="text-xs md:text-sm">Chat Admin 24/7</span>
     </a>
 
     <!-- Topbar Legalitas & Kontak -->
@@ -157,11 +161,11 @@
             <div class="flex items-center gap-4">
                 <span class="text-gold-400 font-semibold"><i class="fas fa-shield-check mr-1.5"></i>Resmi & Berizin Operasional</span>
                 <span class="hidden sm:inline text-slate-400">|</span>
-                <span class="hidden sm:inline"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Pool: Gentasari, Kroya, Cilacap</span>
+                <span class="hidden sm:inline"><i class="fas fa-map-marker-alt text-gold-400 mr-1.5"></i>Pool Pusat: Gentasari, Kroya, Cilacap</span>
             </div>
             <div class="flex items-center gap-4 font-semibold">
                 <a href="https://wa.me/6285869133332" target="_blank" class="text-gold-300 hover:text-white transition">
-                    <i class="fab fa-whatsapp text-emerald-400 mr-1"></i> 0858-6913-3332
+                    <i class="fab fa-whatsapp text-emerald-400 mr-1"></i> Hotline VIP: 0858-6913-3332
                 </a>
             </div>
         </div>
@@ -176,635 +180,981 @@
                 </div>
                 <div>
                     <a href="#" class="text-lg md:text-xl font-extrabold tracking-wider text-white">EL FAZZA <span class="gold-gradient-text">TRANS</span></a>
-                    <p class="text-[10px] text-gold-400/90 font-semibold tracking-widest uppercase">Travel • Carter • Wisata • Paket</p>
+                    <p class="text-[10px] text-gold-400/90 font-semibold tracking-widest uppercase">Executive Door-to-Door & Carter</p>
                 </div>
             </div>
-            <nav class="hidden lg:flex space-x-6 font-semibold text-xs uppercase tracking-wider text-slate-300">
-                <a href="#booking" class="hover:text-gold-400 transition">Beranda</a>
-                <a href="#tentang-kami" class="hover:text-gold-400 transition">Tentang Kami</a>
-                <a href="#layanan" class="hover:text-gold-400 transition">Layanan</a>
-                <a href="#armada" class="hover:text-gold-400 transition">Armada</a>
-                <a href="#daftar-tarif" class="hover:text-gold-400 transition">Rute</a>
-                <a href="#kontak" class="hover:text-gold-400 transition">Kontak</a>
+            <nav class="hidden lg:flex space-x-5 font-semibold text-xs uppercase tracking-wider text-slate-300">
+                <a href="#booking" class="hover:text-gold-400 transition">Pesan Tiket</a>
+                <a href="#tentang-kami" class="hover:text-gold-400 transition">Profil</a>
+                <a href="#daftar-tarif" class="hover:text-gold-400 transition">Tarif Rute</a>
+                <a href="#rute-populer" class="hover:text-gold-400 transition">Jangkauan</a>
+                <a href="#armada" class="hover:text-gold-400 transition">Armada VIP</a>
+                <a href="#testimoni" class="hover:text-gold-400 transition">Testimoni</a>
+                <a href="#faq" class="hover:text-gold-400 transition">FAQ</a>
             </nav>
             <a href="#booking" class="gold-btn text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition flex items-center gap-2">
-                <i class="fas fa-ticket-alt"></i> Pesan Sekarang
+                <i class="fas fa-ticket-alt"></i> Booking Sekarang
             </a>
         </div>
     </header>
 
-    <!-- ==================== 1. HERO 2 KOLOM + STATS BAR ==================== -->
-    <section id="booking" class="relative overflow-hidden bg-gradient-to-b from-navy-900 via-navy-950 to-navy-950 pt-10 pb-12 px-4">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[760px] h-[360px] bg-gold-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+    <!-- ==================== HERO SECTION: SOCIAL PROOF + JAMINAN + GLASSMORPHISM FORM ==================== -->
+    <section id="booking" class="relative overflow-hidden bg-gradient-to-b from-navy-900 via-navy-950 to-navy-950 pt-8 pb-12 px-4">
+        <!-- Ambient Gold Glow Background -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gold-500/10 blur-[120px] rounded-full pointer-events-none"></div>
 
         <div class="container mx-auto max-w-6xl relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                <!-- Kolom Kiri: Headline & Identitas -->
-                <div class="lg:col-span-6 space-y-5 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 bg-navy-800/90 border border-gold-400/40 px-3.5 py-1.5 rounded-full text-xs font-bold text-gold-300">
-                        <span class="text-gold-400">★★★★★</span>
-                        <span>4.9/5 Rating • 10.000+ Penumpang</span>
-                    </div>
 
-                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-[1.12]">
-                        PERJALANAN NYAMAN BERSAMA <span class="gold-gradient-text">EL FAZZA TRANS</span>
-                    </h1>
-
-                    <p class="text-xs sm:text-sm md:text-base text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                        Layanan <strong>Travel Door-to-Door</strong>, <strong>Carter Mobil (Drop/PP)</strong>, <strong>Paket Wisata</strong>, dan <strong>Kirim Paket Kilat</strong> dari <strong>Cilacap & Kroya</strong> menuju <strong>Jabodetabek, Bandung, Semarang, Surabaya</strong>, serta berbagai kota di Pulau Jawa & Bali.
-                    </p>
-
-                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1 text-xs font-bold text-slate-200">
-                        <span class="bg-navy-900/90 border border-gold-500/25 px-3.5 py-2 rounded-xl">
-                            <i class="fas fa-home text-gold-400 mr-1.5"></i>Jemput Depan Rumah
-                        </span>
-                        <span class="bg-navy-900/90 border border-gold-500/25 px-3.5 py-2 rounded-xl">
-                            <i class="fas fa-shield-check text-emerald-400 mr-1.5"></i>Rekening Resmi Owner
-                        </span>
-                    </div>
+            <!-- 1. SOCIAL PROOF & LEGALITAS PALING ATAS -->
+            <div class="text-center max-w-3xl mx-auto mb-8">
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-navy-800/90 border border-gold-400/50 px-4 py-1.5 rounded-full text-xs font-bold text-gold-300 shadow-lg mb-4">
+                    <span>★ 4.9/5 Rating</span>
+                    <span class="text-gold-500">•</span>
+                    <span>10.000+ Penumpang Puas</span>
+                    <span class="text-gold-500">•</span>
+                    <span class="text-emerald-400"><i class="fas fa-check-circle mr-1"></i>Resmi & Berizin</span>
                 </div>
 
-                <!-- Kolom Kanan: Kotak Form Pemesanan -->
-                <div class="lg:col-span-6">
-                    <div class="glass-card p-6 md:p-7 rounded-3xl">
-                        <div class="flex items-center justify-between border-b border-gold-500/20 pb-3.5 mb-4">
-                            <div>
-                                <h2 class="text-base md:text-lg font-extrabold text-white">Booking Travel / Carter / Paket</h2>
-                                <p class="text-[11px] text-slate-400">Konfirmasi cepat via WhatsApp 24 Jam</p>
-                            </div>
-                            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2.5 py-1 rounded-full">
-                                Online 24/7
-                            </span>
+                <h1 class="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                    Perjalanan Eksekutif <span class="gold-gradient-text">Door-to-Door</span> Aman & Tepat Waktu
+                </h1>
+                <p class="text-xs sm:text-sm md:text-base text-slate-300 mt-3 max-w-2xl mx-auto leading-relaxed">
+                    Layanan Travel Reguler, Carter Drop/PP, Paket Wisata & Kirim Paket Kilat dari <strong>Cilacap sekitarnya</strong> menuju <strong>Jabodetabek, Bandung, Semarang, Surabaya</strong> & seluruh kota besar di Pulau Jawa.
+                </p>
+
+                <!-- 2. JAMINAN KEAMANAN & KEPASTIAN (4 POIN KRUSIAL) -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 mt-6 text-left">
+                    <div class="bg-navy-900/90 border border-gold-500/25 p-3 rounded-2xl flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                            <i class="fas fa-home text-sm"></i>
                         </div>
-
-                        <form id="formTravel" onsubmit="kirimFormWA(event)" class="space-y-3 text-xs">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Nama Pemesan *</label>
-                                    <input type="text" id="nama" required placeholder="Nama lengkap Anda" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                </div>
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">No. WhatsApp *</label>
-                                    <input type="tel" id="nohp" required placeholder="085869133332" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Layanan *</label>
-                                    <select id="layanan_tipe" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                        <option value="Travel Reguler (Door to Door)" class="bg-navy-900">Travel Reguler (Door to Door)</option>
-                                        <option value="Carter Mobil VIP (Drop / PP)" class="bg-navy-900">Carter Mobil (Drop / PP)</option>
-                                        <option value="Paket Wisata Rombongan" class="bg-navy-900">Paket Wisata Rombongan</option>
-                                        <option value="Kirim Paket Kilat" class="bg-navy-900">Kirim Paket Kilat</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Armada *</label>
-                                    <select id="armada_pilihan" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                        <option value="Daihatsu Sigra (7 Seat)" class="bg-navy-900">Daihatsu Sigra (7 Seat)</option>
-                                        <option value="Toyota Calya (7 Seat)" class="bg-navy-900">Toyota Calya (7 Seat)</option>
-                                        <option value="Toyota Avanza (7 Seat)" class="bg-navy-900">Toyota Avanza (7 Seat)</option>
-                                        <option value="Toyota Avanza FWD (7 Seat)" class="bg-navy-900">Toyota Avanza FWD (7 Seat)</option>
-                                        <option value="Toyota Innova Reborn (7 Seat)" class="bg-navy-900">Toyota Innova Reborn (7 Seat)</option>
-                                        <option value="Toyota Hiace (12-15 Seat)" class="bg-navy-900">Toyota Hiace (12-15 Seat)</option>
-                                        <option value="Isuzu Elf Short (16 Seat)" class="bg-navy-900">Isuzu Elf Short (16 Seat)</option>
-                                        <option value="Isuzu Elf Long (19 Seat)" class="bg-navy-900">Isuzu Elf Long (19 Seat)</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Titik Jemput *</label>
-                                    <input type="text" id="jemput_spesifik" required placeholder="Alamat / Kecamatan jemput" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                </div>
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Kota / Alamat Tujuan *</label>
-                                    <input type="text" id="tujuan_spesifik" required placeholder="Jabodetabek / Bandung / Semarang / Surabaya" class="w-full px-3.5 py-2.5 rounded-xl glass-input">
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-3 gap-3">
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Tanggal *</label>
-                                    <input type="date" id="tanggal" required class="w-full px-3 py-2.5 rounded-xl glass-input">
-                                </div>
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Sesi Jam</label>
-                                    <select id="jam" class="w-full px-3 py-2.5 rounded-xl glass-input">
-                                        <option value="Pagi (08:00 - 10:00 WIB)" class="bg-navy-900">Pagi</option>
-                                        <option value="Siang (13:00 - 15:00 WIB)" class="bg-navy-900">Siang</option>
-                                        <option value="Sore (16:00 - 18:00 WIB)" class="bg-navy-900">Sore</option>
-                                        <option value="Malam (19:00 - 21:00 WIB)" class="bg-navy-900">Malam</option>
-                                    </select>
-                                </div>
-                                <div>
-                                    <label class="block font-bold text-gold-300 mb-1">Jumlah</label>
-                                    <input type="number" id="jumlah" min="1" value="1" class="w-full px-3 py-2.5 rounded-xl glass-input">
-                                </div>
-                            </div>
-
-                            <!-- Pilih Kursi Ringkas -->
-                            <div class="bg-navy-950/75 p-3 rounded-xl border border-gold-500/20">
-                                <span class="block font-bold text-gold-300 mb-1.5 text-[11px]">Pilih Kursi (Opsional):</span>
-                                <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-[11px] text-center">
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Depan (VIP)" class="hidden"> Depan
-                                    </label>
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Baris 2 Kiri" class="hidden"> 2 Kiri
-                                    </label>
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Baris 2 Kanan" class="hidden"> 2 Kanan
-                                    </label>
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Baris 3 Kiri" class="hidden"> 3 Kiri
-                                    </label>
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Baris 3 Kanan" class="hidden"> 3 Kanan
-                                    </label>
-                                    <label class="cursor-pointer border border-gold-500/30 bg-navy-900 py-1.5 px-1 rounded-lg has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
-                                        <input type="checkbox" name="kursi" value="Bebas" class="hidden"> Bebas
-                                    </label>
-                                </div>
-                            </div>
-
-                            <button type="submit" class="w-full gold-btn text-navy-950 font-black py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2 text-sm">
-                                <i class="fab fa-whatsapp text-xl"></i> Pesan Sekarang via WhatsApp
-                            </button>
-                        </form>
+                        <div>
+                            <p class="text-xs font-bold text-white leading-tight">Jemput Depan Pintu</p>
+                            <p class="text-[10px] text-slate-400">Antar sampai alamat</p>
+                        </div>
+                    </div>
+                    <div class="bg-navy-900/90 border border-gold-500/25 p-3 rounded-2xl flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                            <i class="fas fa-clock text-sm"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-white leading-tight">Garansi Tepat Waktu</p>
+                            <p class="text-[10px] text-slate-400">Jadwal keberangkatan pasti</p>
+                        </div>
+                    </div>
+                    <div class="bg-navy-900/90 border border-gold-500/25 p-3 rounded-2xl flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                            <i class="fas fa-car text-sm"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-white leading-tight">Armada Prima & Bersih</p>
+                            <p class="text-[10px] text-slate-400">Full AC & wangi terawat</p>
+                        </div>
+                    </div>
+                    <div class="bg-navy-900/90 border border-gold-500/25 p-3 rounded-2xl flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center shrink-0">
+                            <i class="fas fa-shield-alt text-sm"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-white leading-tight">Transaksi Resmi</p>
+                            <p class="text-[10px] text-slate-400">Rekening owner & driver resmi</p>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Bar Statistik Kepercayaan (4 Kolom) -->
-            <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 bg-navy-900/85 border border-gold-500/30 rounded-2xl p-5 text-center shadow-xl">
+            <!-- Banner Armada Resmi -->
+            <div class="max-w-4xl mx-auto mb-6 rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl">
+                <img src="banner-elfazza.png" onerror="this.parentElement.style.display='none'" alt="Armada Resmi EL FAZZA TRANS" class="w-full h-auto object-cover block">
+            </div>
+
+            <!-- 3. FORMULIR GLASSMORPHISM MODERN -->
+            <div class="max-w-4xl mx-auto glass-card p-6 md:p-8 rounded-3xl">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gold-500/20 pb-4 mb-5">
+                    <div>
+                        <h2 class="text-lg md:text-xl font-extrabold text-white flex items-center gap-2">
+                            <i class="fas fa-calendar-check text-gold-400"></i> Reservasi Tiket & Carter Online
+                        </h2>
+                        <p class="text-xs text-slate-300">Pilih jadwal, armada, dan posisi nomor kursi favorit Anda untuk konfirmasi instan.</p>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-[11px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-3 py-1 rounded-full self-start sm:self-auto">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Admin Online 24 Jam
+                    </span>
+                </div>
+
+                <form id="formTravel" onsubmit="kirimFormWA(event)" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Nama Lengkap Pemesan *</label>
+                        <input type="text" id="nama" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Nomor WhatsApp / HP Aktif *</label>
+                        <input type="tel" id="nohp" required placeholder="Contoh: 085869133332" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Kategori Layanan *</label>
+                        <select id="layanan_tipe" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                            <option value="Travel Reguler (Door to Door)" class="bg-navy-900">Travel Reguler (Door to Door - Per Kursi)</option>
+                            <option value="Carter Mobil VIP (Drop / PP)" class="bg-navy-900">Carter Mobil VIP (Drop / Pulang Pergi)</option>
+                            <option value="Paket Wisata Rombongan" class="bg-navy-900">Paket Wisata Keluarga / Ziarah / Rombongan</option>
+                            <option value="Kirim Paket Kilat Sehari Sampai" class="bg-navy-900">Kirim Paket & Dokumen Kilat Antar Kota</option>
+                        </select>
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">
+                            <i class="fas fa-map-marker-alt text-gold-400 mr-1"></i>Alamat Penjemputan Lengkap *
+                        </label>
+                        <textarea id="jemput_spesifik" required rows="2" placeholder="Nama Jalan, No. Rumah, RT/RW, Desa/Kelurahan, Kecamatan, Kota & Patokan Lokasi" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm"></textarea>
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">
+                            <i class="fas fa-location-arrow text-gold-400 mr-1"></i>Alamat Tujuan Lengkap *
+                        </label>
+                        <textarea id="tujuan_spesifik" required rows="2" placeholder="Nama Jalan, No. Rumah, Perumahan, RT/RW, Kecamatan, Kota Tujuan" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Tanggal Keberangkatan *</label>
+                        <input type="date" id="tanggal" required class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Jadwal Jam Berangkat</label>
+                        <select id="jam" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                            <option value="Pagi (08:00 - 10:00 WIB)" class="bg-navy-900">Pagi (08:00 - 10:00 WIB)</option>
+                            <option value="Siang (13:00 - 15:00 WIB)" class="bg-navy-900">Siang (13:00 - 15:00 WIB)</option>
+                            <option value="Sore (16:00 - 18:00 WIB)" class="bg-navy-900">Sore (16:00 - 18:00 WIB)</option>
+                            <option value="Malam (19:00 - 21:00 WIB)" class="bg-navy-900">Malam (19:00 - 21:00 WIB)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Pilihan Armada VIP</label>
+                        <select id="armada_pilihan" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                            <option value="Bebas (Unit Terbaik Tersedia)" class="bg-navy-900">Bebas / Unit Terbaik Tersedia</option>
+                            <option value="Daihatsu Sigra (7 Seat)" class="bg-navy-900">Daihatsu Sigra (7 Seat)</option>
+                            <option value="Toyota Calya (7 Seat)" class="bg-navy-900">Toyota Calya (7 Seat)</option>
+                            <option value="Toyota Avanza (7 Seat)" class="bg-navy-900">Toyota Avanza (7 Seat)</option>
+                            <option value="Toyota Avanza FWD (7 Seat)" class="bg-navy-900">Toyota Avanza FWD (7 Seat)</option>
+                            <option value="Toyota Innova Reborn (7 Seat)" class="bg-navy-900">Toyota Innova Reborn (7 Seat)</option>
+                            <option value="Toyota Hiace (12-15 Seat)" class="bg-navy-900">Toyota Hiace (12-15 Seat)</option>
+                            <option value="Isuzu Elf Short (16 Seat)" class="bg-navy-900">Isuzu Elf Short (16 Seat)</option>
+                            <option value="Isuzu Elf Long (19 Seat)" class="bg-navy-900">Isuzu Elf Long (19 Seat)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-gold-300 mb-1.5">Jumlah Penumpang / Paket</label>
+                        <input type="number" id="jumlah" min="1" value="1" class="w-full px-4 py-2.5 rounded-xl glass-input text-sm">
+                    </div>
+
+                    <!-- FITUR PILIH KURSI (SEAT SELECTOR) -->
+                    <div class="md:col-span-2 bg-navy-950/70 p-4 rounded-2xl border border-gold-500/25">
+                        <label class="block text-xs font-bold text-gold-300 mb-2">
+                            <i class="fas fa-chair text-gold-400 mr-1.5"></i>Pilih Posisi Nomor Kursi Favorit Anda (Opsional):
+                        </label>
+                        <div class="grid grid-cols-2 sm:grid-cols-6 gap-2 text-center text-xs">
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Depan (Samping Driver)" class="hidden"> Depan (VIP)
+                            </label>
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Baris 2 (Kiri)" class="hidden"> Baris 2 (Kiri)
+                            </label>
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Baris 2 (Kanan)" class="hidden"> Baris 2 (Kanan)
+                            </label>
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Baris 3 (Kiri)" class="hidden"> Baris 3 (Kiri)
+                            </label>
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Baris 3 (Kanan)" class="hidden"> Baris 3 (Kanan)
+                            </label>
+                            <label class="cursor-pointer border border-gold-500/30 bg-navy-900/90 text-slate-200 p-2.5 rounded-xl hover:border-gold-400 has-[:checked]:bg-gold-500 has-[:checked]:text-navy-950 has-[:checked]:font-extrabold transition">
+                                <input type="checkbox" name="kursi" value="Bebas Driver" class="hidden"> Bebas Driver
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- BLOK REKENING OWNER RESMI -->
+                    <div id="pembayaran" class="md:col-span-2 bg-navy-950/80 border border-gold-500/30 p-4 rounded-2xl">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-shield-check text-gold-400 text-base"></i>
+                                <h3 class="font-bold text-gold-300 text-xs uppercase tracking-wider">Informasi DP • Rekening Resmi Owner</h3>
+                            </div>
+                            <span id="copyStatus" class="text-[11px] text-emerald-400 font-semibold hidden"><i class="fas fa-check mr-1"></i>Nomor berhasil disalin!</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs">
+                            <div class="bg-navy-900/90 p-2.5 rounded-xl border border-slate-800">
+                                <span class="text-slate-400 text-[10px] block">Atas Nama Owner:</span>
+                                <span class="font-bold text-white">MOCHAMAD HARIS MUNAWIR</span>
+                            </div>
+                            <div class="bg-navy-900/90 p-2.5 rounded-xl border border-slate-800 flex items-center justify-between">
+                                <div>
+                                    <span class="text-slate-400 text-[10px] block">Bank MANDIRI:</span>
+                                    <span class="font-extrabold text-gold-400">18-000-11-555-648</span>
+                                </div>
+                                <button type="button" onclick="salinTeks('1800011555648')" title="Salin Nomor Rekening" class="text-slate-400 hover:text-gold-400 p-1.5">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="bg-navy-900/90 p-2.5 rounded-xl border border-slate-800 flex items-center justify-between">
+                                <div>
+                                    <span class="text-slate-400 text-[10px] block">DANA / GOPAY:</span>
+                                    <span class="font-extrabold text-emerald-400">085-8691-3333-2</span>
+                                </div>
+                                <button type="button" onclick="salinTeks('085869133332')" title="Salin Nomor E-Wallet" class="text-slate-400 hover:text-emerald-400 p-1.5">
+                                    <i class="fas fa-copy"></i>
+                                </button>
+                            </div>
+                            <div class="bg-navy-900/90 p-2.5 rounded-xl border border-slate-800">
+                                <span class="text-slate-400 text-[10px] block">QRIS All Bank / Tunai:</span>
+                                <span class="font-bold text-slate-200">Konfirmasi via Admin WA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TOMBOL EMAS MENCOLOK -->
+                    <div class="md:col-span-2 mt-2">
+                        <button type="submit" class="w-full gold-btn text-navy-950 font-black py-4 px-6 rounded-2xl transition transform hover:-translate-y-0.5 flex items-center justify-center gap-3 text-base md:text-lg tracking-wide">
+                            <i class="fab fa-whatsapp text-2xl"></i> KIRIM PEMESANAN VIA WHATSAPP
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- 4. BAR STATISTIK KEPERCAYAAN (TRUST METRICS) -->
+            <div class="max-w-4xl mx-auto mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 bg-navy-900/80 border border-gold-500/30 rounded-2xl p-5 text-center shadow-xl">
                 <div class="border-r border-slate-800 last:border-none">
                     <p class="text-xl sm:text-2xl font-black gold-gradient-text">100%</p>
-                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Door-to-Door</p>
+                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Pasti Berangkat</p>
                 </div>
                 <div class="md:border-r border-slate-800">
-                    <p class="text-xl sm:text-2xl font-black gold-gradient-text">10.000+</p>
-                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Penumpang Puas</p>
+                    <p class="text-xl sm:text-2xl font-black gold-gradient-text">24/7</p>
+                    <p class="text-xs font-semibold text-slate-300 mt-0.5">CS Responsif</p>
                 </div>
                 <div class="border-r border-slate-800">
                     <p class="text-xl sm:text-2xl font-black gold-gradient-text">8 Tipe</p>
-                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Armada Terawat</p>
+                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Armada Lengkap</p>
                 </div>
                 <div>
-                    <p class="text-xl sm:text-2xl font-black gold-gradient-text">24 Jam</p>
-                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Driver & Admin</p>
+                    <p class="text-xl sm:text-2xl font-black gold-gradient-text">4.9 ★</p>
+                    <p class="text-xs font-semibold text-slate-300 mt-0.5">Google Review</p>
                 </div>
             </div>
+
         </div>
     </section>
 
-    <!-- ==================== 2. TENTANG KAMI, VISI MISI & 4 KARTU LAYANAN ==================== -->
+    <!-- ==================== PROFIL PERUSAHAAN (TENTANG KAMI, VISI MISI & CARA PESAN) ==================== -->
     <section id="tentang-kami" class="py-14 bg-navy-900 border-t border-gold-500/20">
         <div class="container mx-auto px-4 max-w-6xl">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-10">
-                <div class="lg:col-span-7 space-y-5">
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Mengenal Lebih Dekat</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">TENTANG EL FAZZA TRANS</h2>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <!-- Grid Profil & Visi Misi -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+                <!-- Tentang Kami & 4 Layanan Utama -->
+                <div class="lg:col-span-7 bg-navy-950/90 p-6 md:p-8 rounded-3xl border border-gold-500/25 flex flex-col justify-between shadow-xl">
                     <div>
-                        <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Company Profile</span>
-                        <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">Tentang Kami</h2>
-                        <p class="text-xs md:text-sm text-slate-300 leading-relaxed mt-3">
-                            <strong>EL FAZZA TRANS</strong> berpusat di <strong>Dusun Gunung Nangka, Desa Gentasari, Kroya, Cilacap</strong> dan melayani perjalanan reguler antar-kota, carter pribadi/rombongan, paket wisata, serta pengiriman paket kilat dengan rute utama <strong>Cilacap sekitarnya – Jabodetabek – Bandung – Semarang – Surabaya</strong> dan kota-kota lainnya.
+                        <span class="inline-block bg-gold-500/15 text-gold-400 border border-gold-500/30 text-[11px] font-bold px-3 py-1 rounded-full mb-3">
+                            Pusat Operasional: Gentasari, Kroya, Cilacap
+                        </span>
+                        <h3 class="text-xl md:text-2xl font-extrabold text-white mb-3 leading-snug">
+                            Mitra Transportasi Darat Andalan dari Cilacap Menuju Kota-Kota Besar di Pulau Jawa
+                        </h3>
+                        <p class="text-xs md:text-sm text-slate-300 leading-relaxed mb-4">
+                            <strong>EL FAZZA TRANS</strong> adalah penyedia jasa transportasi darat yang berpusat di <strong>Gentasari, Kroya, Kabupaten Cilacap</strong>, melayani mobilitas masyarakat di area <strong>Cilacap dan sekitarnya</strong> menuju <strong>Jabodetabek, Bandung, Semarang, Surabaya</strong>, serta berbagai kota tujuan di Jawa dan Bali.
+                        </p>
+                        <p class="text-xs md:text-sm text-slate-300 leading-relaxed mb-6">
+                            Dengan sistem <strong>Door-to-Door</strong> (jemput di depan rumah dan antar langsung ke titik tujuan), armada yang rutin dirawat, serta pengemudi berpengalaman di jalur lintas selatan maupun jalur tol utama, kami berkomitmen menghadirkan perjalanan yang aman, nyaman, dan tepat waktu.
                         </p>
                     </div>
 
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                        <div class="bg-navy-950/90 p-4 rounded-2xl border border-gold-500/25">
-                            <h3 class="text-sm font-extrabold text-gold-400 mb-1.5">Visi</h3>
-                            <p class="text-xs text-slate-300 leading-relaxed">
-                                Menjadi layanan travel door-to-door dan carter transportasi darat pilihan utama dari Cilacap menuju berbagai kota besar di Pulau Jawa dengan mengutamakan keselamatan, ketepatan waktu, dan pelayanan ramah.
-                            </p>
+                    <!-- 4 Layanan Utama -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 border-t border-slate-800">
+                        <div class="bg-navy-900/90 p-3.5 rounded-2xl border border-slate-800/90 flex items-start gap-3">
+                            <i class="fas fa-route text-gold-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-xs font-extrabold text-white">Travel Reguler Door-to-Door</h4>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Antar-jemput alamat setiap hari (Pagi, Siang, Sore, Malam).</p>
+                            </div>
                         </div>
-                        <div class="bg-navy-950/90 p-4 rounded-2xl border border-gold-500/25">
-                            <h3 class="text-sm font-extrabold text-gold-400 mb-1.5">Misi</h3>
-                            <ul class="text-xs text-slate-300 space-y-1 leading-relaxed">
-                                <li>• Armada bersih, wangi, & terawat rutin.</li>
-                                <li>• Pemesanan mudah & posisi kursi jelas.</li>
-                                <li>• Transaksi aman ke rekening resmi owner.</li>
-                                <li>• Driver sopan, disiplin, & berpengalaman.</li>
-                            </ul>
+                        <div class="bg-navy-900/90 p-3.5 rounded-2xl border border-slate-800/90 flex items-start gap-3">
+                            <i class="fas fa-car-side text-gold-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-xs font-extrabold text-white">Carter Mobil & Drop-Off</h4>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Sewa 1 unit privat (PP / sekali jalan) untuk keluarga & dinas.</p>
+                            </div>
+                        </div>
+                        <div class="bg-navy-900/90 p-3.5 rounded-2xl border border-slate-800/90 flex items-start gap-3">
+                            <i class="fas fa-bus-alt text-gold-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-xs font-extrabold text-white">Paket Wisata & Ziarah</h4>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Perjalanan rombongan nyaman dengan Hiace & Isuzu Elf.</p>
+                            </div>
+                        </div>
+                        <div class="bg-navy-900/90 p-3.5 rounded-2xl border border-slate-800/90 flex items-start gap-3">
+                            <i class="fas fa-box-open text-gold-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-xs font-extrabold text-white">Kirim Paket Kilat Antar-Kota</h4>
+                                <p class="text-[11px] text-slate-400 mt-0.5">Titipan dokumen & barang berharga cepat sampai tujuan.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="lg:col-span-5">
-                    <div class="rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl bg-navy-950">
-                        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=900&q=80" alt="Armada EL FAZZA TRANS" class="w-full h-64 object-cover">
+                <!-- Visi & Misi -->
+                <div class="lg:col-span-5 bg-navy-950/90 p-6 md:p-8 rounded-3xl border border-gold-500/25 flex flex-col justify-between shadow-xl space-y-6">
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center">
+                                <i class="fas fa-eye text-sm"></i>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white">Visi Kami</h3>
+                        </div>
+                        <p class="text-xs md:text-sm text-slate-300 leading-relaxed bg-navy-900/80 p-4 rounded-2xl border border-slate-800">
+                            Menjadi layanan travel door-to-door dan carter transportasi darat pilihan utama masyarakat Cilacap dan sekitarnya menuju berbagai kota besar di Pulau Jawa dengan mengutamakan keselamatan, ketepatan waktu, dan pelayanan ramah.
+                        </p>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <div class="w-8 h-8 rounded-lg bg-gold-500/15 text-gold-400 flex items-center justify-center">
+                                <i class="fas fa-bullseye text-sm"></i>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-white">Misi Kami</h3>
+                        </div>
+                        <ul class="space-y-2.5 text-xs text-slate-300">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-gold-400 mt-0.5 shrink-0"></i>
+                                <span>Menyediakan armada kendaraan bersih, wangi, dan terawat secara berkala sesuai kebutuhan penumpang.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-gold-400 mt-0.5 shrink-0"></i>
+                                <span>Memberikan kemudahan reservasi online dengan pilihan jadwal dan posisi nomor kursi yang transparan.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-gold-400 mt-0.5 shrink-0"></i>
+                                <span>Menjamin keamanan transaksi pelanggan melalui rekening resmi pemilik usaha tanpa biaya tersembunyi.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fas fa-check-circle text-gold-400 mt-0.5 shrink-0"></i>
+                                <span>Menghadirkan pengemudi profesional yang sopan, disiplin, dan mengutamakan keselamatan berkendara.</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- 4 Kartu Layanan (Sesuai Referensi) -->
-            <div id="layanan" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <div class="bg-navy-950 p-5 rounded-2xl border border-gold-500/25 hover:border-gold-400 transition">
-                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
-                        <i class="fas fa-shuttle-van text-base"></i>
+            <!-- 4 Langkah Mudah Pemesanan (How to Book) -->
+            <div class="mt-8 bg-navy-950/90 p-6 rounded-3xl border border-gold-500/25">
+                <h3 class="text-center text-sm md:text-base font-extrabold text-gold-300 uppercase tracking-wider mb-5">
+                    4 Langkah Mudah Memesan di EL FAZZA TRANS
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+                    <div class="bg-navy-900 p-4 rounded-2xl border border-slate-800 relative">
+                        <span class="text-gold-400 font-black text-base block mb-1">01. Isi Form / Chat WA</span>
+                        <p class="text-slate-400 leading-relaxed">Lengkapi data rute, tanggal, armada, dan pilihan kursi pada formulir pemesanan.</p>
                     </div>
-                    <h3 class="font-extrabold text-sm text-white mb-1">Travel Reguler</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">Antar-jemput door-to-door rutin setiap hari dengan pilihan jadwal & kursi.</p>
-                </div>
-
-                <div class="bg-navy-950 p-5 rounded-2xl border border-gold-500/25 hover:border-gold-400 transition">
-                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
-                        <i class="fas fa-car text-base"></i>
+                    <div class="bg-navy-900 p-4 rounded-2xl border border-slate-800 relative">
+                        <span class="text-gold-400 font-black text-base block mb-1">02. Konfirmasi Admin</span>
+                        <p class="text-slate-400 leading-relaxed">Admin kami mengecek ketersediaan kursi/unit dan menginformasikan rincian tarif resmi.</p>
                     </div>
-                    <h3 class="font-extrabold text-sm text-white mb-1">Carter Mobil</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">Sewa 1 unit privat (drop-off atau PP) untuk keluarga, dinas, & antar-jemput.</p>
-                </div>
-
-                <div class="bg-navy-950 p-5 rounded-2xl border border-gold-500/25 hover:border-gold-400 transition">
-                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
-                        <i class="fas fa-bus text-base"></i>
+                    <div class="bg-navy-900 p-4 rounded-2xl border border-slate-800 relative">
+                        <span class="text-gold-400 font-black text-base block mb-1">03. DP Tanda Jadi Resmi</span>
+                        <p class="text-slate-400 leading-relaxed">Kunci jadwal & kursi dengan transfer DP ke rekening resmi a.n. Mochamad Haris Munawir.</p>
                     </div>
-                    <h3 class="font-extrabold text-sm text-white mb-1">Paket Wisata</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">Perjalanan wisata keluarga, ziarah, & rombongan dengan Hiace atau Elf.</p>
-                </div>
-
-                <div class="bg-navy-950 p-5 rounded-2xl border border-gold-500/25 hover:border-gold-400 transition">
-                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center mb-3">
-                        <i class="fas fa-box text-base"></i>
-                    </div>
-                    <h3 class="font-extrabold text-sm text-white mb-1">Kirim Paket Kilat</h3>
-                    <p class="text-xs text-slate-400 leading-relaxed">Pengiriman dokumen & barang antar-kota via armada travel cepat sampai.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 3. TARIF RUTE & PILIHAN ARMADA (GRID 2 KOLOM DI DESKTOP) ==================== -->
-    <section id="daftar-tarif" class="py-14 bg-navy-950 border-t border-gold-500/20">
-        <div class="container mx-auto px-4 max-w-6xl">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-                <!-- Kiri: Tarif Rute Utama & Jangkauan -->
-                <div class="lg:col-span-5 space-y-6">
-                    <div>
-                        <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Rute & Tarif</span>
-                        <h2 class="text-2xl font-extrabold text-white mt-1">Tarif Rute Utama</h2>
-                        <p class="text-xs text-slate-400 mt-1">Gratis jemput/antar area rute utama Cilacap, Kroya, Gentasari, Purwokerto & Purbalingga.</p>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Cilacap – Tegal</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Door-to-Door Reguler</p>
-                            <span class="inline-block mt-3 bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-lg">Mulai Rp 200rb</span>
-                        </div>
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Cilacap – Jabodetabek</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Jakarta, Bogor, Depok, TGR, BKS</p>
-                            <span class="inline-block mt-3 bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-lg">Mulai Rp 250rb</span>
-                        </div>
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Cilacap – Bandung</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Jalur Selatan Nyaman</p>
-                            <span class="inline-block mt-3 bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-lg">Mulai Rp 250rb</span>
-                        </div>
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Cilacap – Cirebon & Indramayu</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Pantura Barat</p>
-                            <span class="inline-block mt-3 bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-lg">Mulai Rp 250rb</span>
-                        </div>
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Cilacap – Cilegon</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Industri & Merak</p>
-                            <span class="inline-block mt-3 bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-lg">Mulai Rp 250rb</span>
-                        </div>
-                        <div class="bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                            <p class="font-extrabold text-sm text-white">Semarang, Surabaya, Jogja, Solo & Bali</p>
-                            <p class="text-[11px] text-slate-400 mt-0.5">Travel & Carter PP</p>
-                            <a href="#booking" onclick="setTujuan('Semarang / Surabaya / Jogja')" class="inline-block mt-3 bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs px-3 py-1 rounded-lg transition">Cek Tarif</a>
-                        </div>
-                    </div>
-
-                    <!-- Rekening Resmi Owner -->
-                    <div class="bg-navy-900/90 p-5 rounded-2xl border border-gold-500/35 space-y-2.5">
-                        <div class="flex items-center justify-between">
-                            <h3 class="text-xs font-extrabold text-gold-400 uppercase tracking-wider">
-                                <i class="fas fa-shield-check mr-1.5"></i>Rekening Resmi Owner
-                            </h3>
-                            <span id="copyStatus" class="text-[11px] text-emerald-400 font-semibold hidden">Tersalin!</span>
-                        </div>
-                        <p class="text-xs text-white font-bold">A.n. MOCHAMAD HARIS MUNAWIR</p>
-                        <div class="flex items-center justify-between bg-navy-950 px-3.5 py-2 rounded-xl border border-slate-800 text-xs">
-                            <span>Mandiri: <strong class="text-gold-400">18-000-11-555-648</strong></span>
-                            <button type="button" onclick="salinTeks('1800011555648')" class="text-slate-400 hover:text-gold-400"><i class="fas fa-copy"></i></button>
-                        </div>
-                        <div class="flex items-center justify-between bg-navy-950 px-3.5 py-2 rounded-xl border border-slate-800 text-xs">
-                            <span>DANA / GoPay: <strong class="text-emerald-400">085-8691-3333-2</strong></span>
-                            <button type="button" onclick="salinTeks('085869133332')" class="text-slate-400 hover:text-emerald-400"><i class="fas fa-copy"></i></button>
-                        </div>
-                        <p class="text-[11px] text-slate-400">QRIS & pembayaran tunai tersedia melalui konfirmasi admin.</p>
+                    <div class="bg-navy-900 p-4 rounded-2xl border border-slate-800 relative">
+                        <span class="text-gold-400 font-black text-base block mb-1">04. Penjemputan Alamat</span>
+                        <p class="text-slate-400 leading-relaxed">Driver menghubungi 30–60 menit sebelum tiba dan menjemput tepat di depan rumah Anda.</p>
                     </div>
                 </div>
-
-                <!-- Kanan: Pilihan Armada (Grid Kartu Unit Mobil) -->
-                <div id="armada" class="lg:col-span-7 space-y-6">
-                    <div>
-                        <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Armada Kami</span>
-                        <h2 class="text-2xl font-extrabold text-white mt-1">Pilihan Armada</h2>
-                        <p class="text-xs text-slate-400 mt-1">Klik unit untuk memilih armada langsung pada formulir pemesanan.</p>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-                        <!-- Sigra -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=600&q=80" alt="Daihatsu Sigra" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Sigra</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">7 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Ekonomis & lincah untuk travel reguler serta keluarga kecil.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Daihatsu Sigra (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Calya -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="Toyota Calya" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Calya</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">7 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Nyaman & irit bahan bakar untuk perjalanan dalam/luar kota.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Toyota Calya (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Avanza -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Avanza</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">7 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">MPV andalan keluarga dengan suspensi nyaman & bagasi pas.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Toyota Avanza (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Avanza FWD -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza FWD" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Avanza FWD</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">7 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Kabin lebih lega & bantingan halus untuk perjalanan jauh.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Toyota Avanza FWD (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Innova Reborn -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-400/60 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80" alt="Toyota Innova Reborn" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Innova Reborn</h3>
-                                        <span class="text-[10px] font-bold text-navy-950 bg-gold-500 px-2 py-0.5 rounded-full">7 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Kabin luas & senyap, ideal untuk rute jauh atau tamu VIP.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Toyota Innova Reborn (7 Seat)')" class="block text-center gold-btn text-navy-950 text-[11px] font-extrabold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Hiace -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=600&q=80" alt="Toyota Hiace" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Hiace</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">12-15 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Kursi lega & nyaman untuk wisata, dinas, atau rombongan.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Toyota Hiace (12-15 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Elf Short -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between">
-                            <div>
-                                <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=600&q=80" alt="Isuzu Elf Short" class="w-full h-28 object-cover">
-                                <div class="p-3.5">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Elf Short</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2 py-0.5 rounded-full">16 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Tangguh & lapang untuk ziarah, acara keluarga, serta grup.</p>
-                                </div>
-                            </div>
-                            <div class="px-3.5 pb-3.5">
-                                <a href="#booking" onclick="setArmada('Isuzu Elf Short (16 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold py-2 rounded-xl transition">Pilih Unit</a>
-                            </div>
-                        </div>
-
-                        <!-- Elf Long -->
-                        <div class="bg-navy-900 rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between sm:col-span-2 md:col-span-2">
-                            <div class="sm:flex items-center">
-                                <img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&w=600&q=80" alt="Isuzu Elf Long" class="w-full sm:w-40 h-28 sm:h-full object-cover shrink-0">
-                                <div class="p-3.5 flex-1">
-                                    <div class="flex justify-between items-center gap-1">
-                                        <h3 class="font-extrabold text-sm text-white">Elf Long</h3>
-                                        <span class="text-[10px] font-bold text-gold-300 bg-navy-950 px-2.5 py-0.5 rounded-full">19 Seat</span>
-                                    </div>
-                                    <p class="text-[11px] text-slate-400 mt-1.5 leading-snug">Kapasitas besar hingga 19 kursi dengan AC merata dan bagasi luas untuk wisata maupun rombongan besar.</p>
-                                    <a href="#booking" onclick="setArmada('Isuzu Elf Long (19 Seat)')" class="mt-2.5 inline-block bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 text-[11px] font-bold px-4 py-1.5 rounded-xl transition">Pilih Elf Long</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
 
-    <!-- ==================== 4. TESTIMONI & FAQ (2 KOLOM DI DESKTOP) ==================== -->
-    <section id="faq" class="py-14 bg-navy-900 border-t border-gold-500/20">
-        <div class="container mx-auto px-4 max-w-6xl">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-                <!-- Kiri: Testimoni Pelanggan -->
-                <div class="lg:col-span-5 space-y-4">
-                    <div>
-                        <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Ulasan Pelanggan</span>
-                        <h2 class="text-2xl font-extrabold text-white mt-1">Testimoni</h2>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-2">
-                        <div class="flex justify-between items-center text-xs">
-                            <span class="text-gold-400">★★★★★</span>
-                            <span class="text-white font-bold">Budi Santoso</span>
-                        </div>
-                        <p class="text-xs text-slate-300 italic">"Dijemput tepat waktu di Gentasari Kroya, mobil bersih, perjalanan ke Bandung nyaman dan aman."</p>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-2">
-                        <div class="flex justify-between items-center text-xs">
-                            <span class="text-gold-400">★★★★★</span>
-                            <span class="text-white font-bold">Rina Kartika</span>
-                        </div>
-                        <p class="text-xs text-slate-300 italic">"Kirim paket ke Jakarta cepat sampai, admin responsif, dan pembayaran jelas ke rekening resmi owner."</p>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-2">
-                        <div class="flex justify-between items-center text-xs">
-                            <span class="text-gold-400">★★★★★</span>
-                            <span class="text-white font-bold">Hendra Wijaya</span>
-                        </div>
-                        <p class="text-xs text-slate-300 italic">"Carter rombongan nyaman, driver ramah menguasai rute, sangat direkomendasikan untuk perjalanan keluarga."</p>
-                    </div>
-                </div>
-
-                <!-- Kanan: FAQ Accordion -->
-                <div class="lg:col-span-7 space-y-4">
-                    <div>
-                        <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Tanya Jawab</span>
-                        <h2 class="text-2xl font-extrabold text-white mt-1">FAQ</h2>
-                    </div>
-
-                    <div class="space-y-2.5 text-xs">
-                        <details open class="bg-navy-950 rounded-2xl border border-slate-800 overflow-hidden">
-                            <summary class="p-4 font-bold text-gold-300 text-xs sm:text-sm flex justify-between items-center cursor-pointer">
-                                <span>Kapan jadwal keberangkatan travel reguler?</span>
-                                <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
-                            </summary>
-                            <div class="px-4 pb-4 text-slate-300 leading-relaxed border-t border-slate-900 pt-2.5">
-                                Keberangkatan tersedia setiap hari pada sesi <strong>Pagi (08.00–10.00)</strong>, <strong>Siang (13.00–15.00)</strong>, <strong>Sore (16.00–18.00)</strong>, dan <strong>Malam (19.00–21.00 WIB)</strong> sebagai estimasi penjemputan awal. Disarankan booking minimal H-1 (atau H-3 s/d H-7 saat peak season).
-                            </div>
-                        </details>
-
-                        <details class="bg-navy-950 rounded-2xl border border-slate-800 overflow-hidden">
-                            <summary class="p-4 font-bold text-gold-300 text-xs sm:text-sm flex justify-between items-center cursor-pointer">
-                                <span>Bagaimana aturan bagasi & barang bawaan?</span>
-                                <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
-                            </summary>
-                            <div class="px-4 pb-4 text-slate-300 leading-relaxed border-t border-slate-900 pt-2.5">
-                                Bagasi gratis maksimal <strong>1 koper sedang (maks. 20 inci) + 1 tas kecil</strong> per penumpang. Barang berlebih harap diinformasikan ke admin (atau gunakan carter mobil). Dilarang membawa hewan peliharaan, barang berbau menyengat, atau barang terlarang.
-                            </div>
-                        </details>
-
-                        <details class="bg-navy-950 rounded-2xl border border-slate-800 overflow-hidden">
-                            <summary class="p-4 font-bold text-gold-300 text-xs sm:text-sm flex justify-between items-center cursor-pointer">
-                                <span>Bagaimana aturan DP, reschedule, dan pembatalan?</span>
-                                <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
-                            </summary>
-                            <div class="px-4 pb-4 text-slate-300 leading-relaxed border-t border-slate-900 pt-2.5">
-                                DP ditransfer ke rekening resmi a.n. <strong>MOCHAMAD HARIS MUNAWIR</strong>. <strong>Reschedule gratis</strong> maksimal 6 jam sebelum jadwal jemput. Pembatalan maksimal 24 jam sebelumnya dapat dialihkan/sesuai ketentuan; pembatalan mendadak (&lt; 6 jam) membuat DP hangus.
-                            </div>
-                        </details>
-
-                        <details class="bg-navy-950 rounded-2xl border border-slate-800 overflow-hidden">
-                            <summary class="p-4 font-bold text-gold-300 text-xs sm:text-sm flex justify-between items-center cursor-pointer">
-                                <span>Bagaimana ketentuan carter mobil & paket kilat?</span>
-                                <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
-                            </summary>
-                            <div class="px-4 pb-4 text-slate-300 leading-relaxed border-t border-slate-900 pt-2.5">
-                                Carter mobil menyewakan 1 unit penuh dengan driver (tersedia opsi All-In maupun terpisah BBM/tol/parkir sesuai kesepakatan; tidak melayani lepas kunci). Paket kilat dikirim lewat armada travel hari itu juga.
-                            </div>
-                        </details>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 5. FOOTER PETA POOL & KONTAK (SESUAI REFERENSI) ==================== -->
-    <footer id="kontak" class="bg-navy-950 text-slate-400 py-12 border-t border-gold-500/30">
-        <div class="container mx-auto px-4 max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <!-- Kiri: Google Maps Pool -->
-            <div class="lg:col-span-6 bg-navy-900 p-4 rounded-2xl border border-gold-500/25">
-                <div class="rounded-xl overflow-hidden border border-slate-800 h-48">
-                    <iframe
-                        src="https://www.google.com/maps?q=Dusun+Gunung+Nangka+Gentasari+Kroya+Cilacap&output=embed"
-                        width="100%"
-                        height="100%"
-                        style="border:0;"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        title="Lokasi Pool EL FAZZA TRANS">
-                    </iframe>
-                </div>
-                <div class="flex items-center justify-between gap-3 mt-3">
-                    <div>
-                        <p class="text-xs font-extrabold text-white">EL FAZZA TRANS • Pool Kroya, Cilacap</p>
-                        <p class="text-[11px] text-slate-400">Dusun Gunung Nangka, Desa Gentasari, RT.08/05, Kroya</p>
-                    </div>
-                    <a href="https://maps.app.goo.gl/qvgHvn9vFZwDgewa9" target="_blank" class="shrink-0 gold-btn text-navy-950 text-xs font-extrabold px-4 py-2 rounded-xl transition">
-                        Pesan Sekarang
-                    </a>
-                </div>
-            </div>
-
-            <!-- Kanan: Informasi Kontak & Sosial -->
-            <div class="lg:col-span-6 space-y-4">
-                <div>
-                    <h3 class="text-xl font-black text-white">EL FAZZA <span class="gold-gradient-text">TRANS</span></h3>
-                    <p class="text-xs text-slate-300 mt-1">
-                        Dusun Gunung Nangka, Desa Gentasari, RT.08/05, Kec. Kroya, Kab. Cilacap, Jawa Tengah 53282
+    <!-- ==================== ZONA GRATIS DOOR TO DOOR ==================== -->
+    <section class="py-8 bg-navy-950 border-y border-gold-500/20">
+        <div class="container mx-auto px-4 max-w-5xl">
+            <div class="bg-navy-900/90 p-6 rounded-2xl border border-gold-500/30 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="space-y-2">
+                    <span class="bg-gold-500/15 text-gold-400 border border-gold-500/30 text-xs font-bold px-3 py-1 rounded-full">
+                        <i class="fas fa-check-circle mr-1"></i>Tanpa Biaya Tersembunyi
+                    </span>
+                    <h3 class="text-lg md:text-xl font-extrabold text-white">Ketentuan Zona Gratis Antar-Jemput (Door-to-Door)</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed max-w-2xl">
+                        Penjemputan dan pengantaran <strong class="text-gold-400">100% GRATIS</strong> untuk seluruh area dalam kota Cilacap, Kroya, Gentasari, Kebumen, Purwokerto, Purbalingga, serta area rute utama kota tujuan. Untuk lokasi penjemputan di luar jangkauan rute utama (pelosok desa/kabupaten pinggiran), berlaku penyesuaian biaya tambahan yang ramah di kantong.
                     </p>
                 </div>
+                <a href="https://wa.me/6285869133332?text=Halo%20EL%20FAZZA%20TRANS,%20saya%20mau%20cek%20apakah%20alamat%20saya%20masuk%20zona%20gratis%20jemput" target="_blank" class="shrink-0 bg-navy-800 hover:bg-navy-700 text-gold-300 border border-gold-500/40 font-bold text-xs px-5 py-3 rounded-xl transition">
+                    Cek Area Lokasi via WA
+                </a>
+            </div>
+        </div>
+    </section>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-semibold text-white">
-                    <div class="bg-navy-900 p-3 rounded-xl border border-slate-800">
-                        <i class="fab fa-whatsapp text-emerald-400 mr-2"></i>0858-6913-3332
+    <!-- ==================== DAFTAR TARIF RUTE UTAMA ==================== -->
+    <section id="daftar-tarif" class="py-14 bg-navy-950">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Tarif Tiket Travel Reguler (Per Kursi)</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">DARI CILACAP • PURWOKERTO • PURBALINGGA</h2>
+                <p class="text-slate-400 text-xs md:text-sm mt-1">Menuju Kota-Kota Besar • Sudah Termasuk Antar-Jemput Area Rute Utama</p>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1. Tegal -->
+                <div class="bg-navy-900 rounded-2xl p-6 border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">01</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 200rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">TEGAL</h3>
+                        <p class="text-xs text-slate-400">Pusat Industri & Kuliner • Antar-Jemput Alamat</p>
                     </div>
-                    <div class="bg-navy-900 p-3 rounded-xl border border-slate-800">
-                        <i class="fas fa-user-shield text-gold-400 mr-2"></i>Mochamad Haris Munawir
-                    </div>
-                    <div class="bg-navy-900 p-3 rounded-xl border border-slate-800">
-                        <i class="fas fa-globe text-gold-400 mr-2"></i>elfazzatrans.com
-                    </div>
-                    <div class="bg-navy-900 p-3 rounded-xl border border-slate-800">
-                        <i class="fas fa-clock text-gold-400 mr-2"></i>Layanan 24 Jam Setiap Hari
-                    </div>
+                    <a href="#booking" onclick="setTujuan('Tegal')" class="mt-5 block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs py-2.5 rounded-xl transition">Pesan Rute Tegal</a>
                 </div>
 
-                <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
-                    <a href="https://wa.me/6285869133332?text=Halo%20EL%20FAZZA%20TRANS,%20saya%20ingin%20bertanya%20jadwal%20&%20tarif" target="_blank" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-navy-950 text-xs font-extrabold px-5 py-2.5 rounded-xl transition">
-                        <i class="fab fa-whatsapp text-base"></i> Chat WhatsApp
-                    </a>
-                    <span class="text-xs text-slate-500">&copy; 2026 EL FAZZA TRANS</span>
+                <!-- 2. Bandung -->
+                <div class="bg-navy-900 rounded-2xl p-6 border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">02</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 250rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">BANDUNG</h3>
+                        <p class="text-xs text-slate-400">Kota Kembang & Wisata • Berangkat Setiap Hari</p>
+                    </div>
+                    <a href="#booking" onclick="setTujuan('Bandung')" class="mt-5 block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs py-2.5 rounded-xl transition">Pesan Rute Bandung</a>
+                </div>
+
+                <!-- 3. Cirebon -->
+                <div class="bg-navy-900 rounded-2xl p-6 border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">03</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 250rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">CIREBON</h3>
+                        <p class="text-xs text-slate-400">Kota Batik & Keraton • Via Jalur Cepat</p>
+                    </div>
+                    <a href="#booking" onclick="setTujuan('Cirebon')" class="mt-5 block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs py-2.5 rounded-xl transition">Pesan Rute Cirebon</a>
+                </div>
+
+                <!-- 4. Indramayu -->
+                <div class="bg-navy-900 rounded-2xl p-6 border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">04</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 250rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">INDRAMAYU</h3>
+                        <p class="text-xs text-slate-400">Hasil Laut & Pertanian • Door-to-Door Service</p>
+                    </div>
+                    <a href="#booking" onclick="setTujuan('Indramayu')" class="mt-5 block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs py-2.5 rounded-xl transition">Pesan Rute Indramayu</a>
+                </div>
+
+                <!-- 5. Jabodetabek -->
+                <div class="bg-navy-900 rounded-2xl p-6 border-2 border-gold-400 transition flex flex-col justify-between shadow-xl relative">
+                    <span class="absolute -top-3 right-5 bg-gold-500 text-navy-950 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase">Paling Laris</span>
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">05</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 250rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">JABODETABEK</h3>
+                        <p class="text-xs text-slate-400">Jakarta, Bogor, Depok, Tangerang, Bekasi • Via Tol</p>
+                    </div>
+                    <a href="#booking" onclick="setTujuan('Jabodetabek')" class="mt-5 block text-center gold-btn text-navy-950 font-extrabold text-xs py-2.5 rounded-xl transition">Pesan Rute Jabodetabek</a>
+                </div>
+
+                <!-- 6. Cilegon -->
+                <div class="bg-navy-900 rounded-2xl p-6 border border-gold-500/25 hover:border-gold-400 transition flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="w-8 h-8 bg-gold-500/15 text-gold-400 font-extrabold rounded-lg flex items-center justify-center text-sm border border-gold-500/30">06</span>
+                            <span class="bg-gold-500 text-navy-950 font-black text-xs px-3 py-1 rounded-full">Mulai Rp 250rb / seat</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-1">CILEGON</h3>
+                        <p class="text-xs text-slate-400">Industri Baja & Pelabuhan Merak • Nyaman & Aman</p>
+                    </div>
+                    <a href="#booking" onclick="setTujuan('Cilegon')" class="mt-5 block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 font-bold text-xs py-2.5 rounded-xl transition">Pesan Rute Cilegon</a>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- ==================== RUTE JANGKAUAN LUAS LAINNYA ==================== -->
+    <section id="rute-populer" class="py-14 bg-navy-900 border-t border-gold-500/20">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Jangkauan Jawa & Bali</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">RUTE TRAVEL & CARTER POPULER</h2>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Reguler & Carter PP</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - JOGJAKARTA</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Kroya • Kebumen • Purworejo • Wates • Jogja</p>
+                    <a href="#booking" onclick="setTujuan('Jogjakarta')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Reguler & Carter PP</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - SEMARANG</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Purwokerto • Wonosobo • Temanggung • Semarang</p>
+                    <a href="#booking" onclick="setTujuan('Semarang')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Reguler & Carter PP</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - SURABAYA</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Solo • Ngawi • Madiun • Mojokerto • Surabaya</p>
+                    <a href="#booking" onclick="setTujuan('Surabaya')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Reguler & Carter PP</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - BANDUNG</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Majenang • Ciamis • Tasikmalaya • Garut • Bandung</p>
+                    <a href="#booking" onclick="setTujuan('Bandung')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Reguler & Carter PP</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - JAKARTA & BOGOR</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Tegal • Cirebon • Karawang • Jakarta • Bogor</p>
+                    <a href="#booking" onclick="setTujuan('Jakarta / Jabodetabek')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+
+                <div class="bg-navy-950 rounded-2xl p-5 border border-slate-800 hover:border-gold-500/50 transition">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-gold-400 text-[10px] font-bold uppercase tracking-wider">Carter & Wisata</span>
+                        <span class="text-emerald-400 text-xs font-bold"><i class="fas fa-check-circle mr-1"></i>Ready</span>
+                    </div>
+                    <h3 class="font-extrabold text-base text-white mb-1">CILACAP - BALI (DENPASAR)</h3>
+                    <p class="text-xs text-slate-400 mb-4">Cilacap • Banyuwangi • Pelabuhan Ketapang • Denpasar</p>
+                    <a href="#booking" onclick="setTujuan('Denpasar (Bali)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 font-bold text-xs py-2 rounded-xl transition">Pilih Rute Ini</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ARMADA VIP (8 UNIT LENGKAP) ==================== -->
+    <section id="armada" class="py-14 bg-navy-950 border-t border-gold-500/20">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Kabin Bersih, Wangi & Terawat</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">PILIHAN ARMADA EKSEKUTIF</h2>
+                <p class="text-slate-400 text-xs md:text-sm mt-1">Tersedia 8 pilihan unit kendaraan sesuai kapasitas penumpang dan kebutuhan perjalanan Anda</p>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- 1. Daihatsu Sigra -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=600&q=80" alt="Daihatsu Sigra" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Hemat & Praktis</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">7 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Daihatsu Sigra</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Pilihan ekonomis dan lincah yang ideal untuk perjalanan travel reguler maupun mobilitas keluarga kecil dengan kabin bersih dan AC sejuk.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Daihatsu Sigra (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Daihatsu Sigra</a>
+                    </div>
+                </div>
+
+                <!-- 2. Toyota Calya -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=600&q=80" alt="Toyota Calya" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Nyaman & Efisien</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">7 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Toyota Calya</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Kendaraan keluarga modern yang nyaman dan irit bahan bakar untuk perjalanan dalam kota maupun antar-kota dengan barang bawaan ringkas.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Toyota Calya (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Toyota Calya</a>
+                    </div>
+                </div>
+
+                <!-- 3. Toyota Avanza -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Favorit Keluarga</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">7 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Toyota Avanza</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">MPV tangguh dan serbaguna yang andal melibas berbagai medan perjalanan antar-kota maupun carter keluarga dengan bagasi memadai.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Toyota Avanza (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Toyota Avanza</a>
+                    </div>
+                </div>
+
+                <!-- 4. Toyota Avanza FWD -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80" alt="Toyota Avanza FWD" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Generasi Terbaru</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">7 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Toyota Avanza FWD</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Hadir dengan penggerak roda depan yang memberikan suspensi lebih empuk dan kabin lebih lega untuk perjalanan jarak jauh maupun bisnis.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Toyota Avanza FWD (7 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Avanza FWD</a>
+                    </div>
+                </div>
+
+                <!-- 5. Toyota Innova Reborn -->
+                <div class="rounded-2xl overflow-hidden border-2 border-gold-400/70 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=600&q=80" alt="Toyota Innova Reborn" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/90 text-gold-400 border border-gold-400/50 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Eksekutif VIP</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">7 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Toyota Innova Reborn</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Pilihan premium dengan kabin luas, suspensi empuk, dan peredaman maksimal untuk perjalanan jauh (Jabodetabek, Bandung, Semarang, Surabaya).</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Toyota Innova Reborn (7 Seat)')" class="block text-center gold-btn text-navy-950 text-xs font-extrabold py-2.5 rounded-xl transition">Pilih Innova Reborn</a>
+                    </div>
+                </div>
+
+                <!-- 6. Toyota Hiace -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=600&q=80" alt="Toyota Hiace" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Rombongan Eksekutif</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">12-15 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Toyota Hiace</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Minibus berkapasitas besar dengan atap tinggi dan kursi reclining yang sangat lega untuk paket wisata, dinas kantor, maupun rombongan keluarga.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Toyota Hiace (12-15 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Toyota Hiace</a>
+                    </div>
+                </div>
+
+                <!-- 7. Isuzu Elf Short -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=600&q=80" alt="Isuzu Elf Short" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Rombongan & Ziarah</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">16 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Isuzu Elf Short</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Armada tangguh dengan ruang kabin lapang yang dirancang khusus untuk kenyamanan perjalanan rombongan ziarah, acara keluarga, maupun grup.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Isuzu Elf Short (16 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Isuzu Elf Short</a>
+                    </div>
+                </div>
+
+                <!-- 8. Isuzu Elf Long -->
+                <div class="rounded-2xl overflow-hidden border border-gold-500/25 hover:border-gold-400 transition bg-navy-900 shadow-xl flex flex-col justify-between">
+                    <div>
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1494515843206-f3117d3f51b7?auto=format&fit=crop&w=600&q=80" alt="Isuzu Elf Long" class="w-full h-40 object-cover">
+                            <span class="absolute top-3 left-3 bg-navy-950/85 text-gold-300 border border-gold-500/40 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Kapasitas Maksimal</span>
+                            <span class="absolute top-3 right-3 bg-gold-500 text-navy-950 text-[11px] font-black px-2.5 py-0.5 rounded-full">19 Seat</span>
+                        </div>
+                        <div class="p-5 pb-2">
+                            <h3 class="font-extrabold text-base text-white mb-1.5">Isuzu Elf Long</h3>
+                            <p class="text-xs text-slate-400 leading-relaxed">Solusi transportasi paling hemat dan lega untuk rombongan besar hingga 19 penumpang dengan AC merata dan bagasi memadai untuk wisata.</p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-3">
+                        <a href="#booking" onclick="setArmada('Isuzu Elf Long (19 Seat)')" class="block text-center bg-navy-800 hover:bg-gold-500 text-gold-300 hover:text-navy-950 border border-gold-500/30 text-xs font-bold py-2.5 rounded-xl transition">Pilih Isuzu Elf Long</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONI & SOCIAL PROOF ==================== -->
+    <section id="testimoni" class="py-14 bg-navy-900 border-t border-gold-500/20">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Rating 4.9/5 dari 10.000+ Penumpang</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">ULASAN PELANGGAN SETIA</h2>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-3 shadow-lg">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-gold-400 text-xs gap-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-[10px] text-emerald-400 font-semibold"><i class="fas fa-check-circle mr-1"></i>Terverifikasi</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed italic">"Pelayanan EL FAZZA TRANS berkelas banget! Driver jemput tepat waktu di depan rumah Gentasari Kroya, mobil bersih wangi, nyetirnya halus. Sampai Bandung tepat waktu."</p>
+                    <div class="font-bold text-xs text-white border-t border-slate-800 pt-3">
+                        Budi Santoso <span class="text-gold-400 font-normal block text-[11px]">Penumpang Rute Kroya - Bandung</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-3 shadow-lg">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-gold-400 text-xs gap-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-[10px] text-emerald-400 font-semibold"><i class="fas fa-check-circle mr-1"></i>Terverifikasi</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed italic">"Langganan kirim paket kilat & dokumen penting ke Jakarta lewat EL FAZZA TRANS. Cepat sampai tujuan dengan aman, admin fast response 24 jam."</p>
+                    <div class="font-bold text-xs text-white border-t border-slate-800 pt-3">
+                        Rina Kartika <span class="text-gold-400 font-normal block text-[11px]">Pelanggan Rute Cilacap - Jakarta</span>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-navy-950 border border-gold-500/25 space-y-3 shadow-lg">
+                    <div class="flex justify-between items-center">
+                        <div class="flex text-gold-400 text-xs gap-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-[10px] text-emerald-400 font-semibold"><i class="fas fa-check-circle mr-1"></i>Terverifikasi</span>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed italic">"Carter unit Hiace sekeluarga buat acara ke Jogja. Unitnya baru, AC dingin merata, dan rekening pembayaran langsung atas nama owner jadi sangat aman."</p>
+                    <div class="font-bold text-xs text-white border-t border-slate-800 pt-3">
+                        Hendra Wijaya <span class="text-gold-400 font-normal block text-[11px]">Carter Rombongan Wisata</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FAQ LENGKAP & INTERAKTIF ==================== -->
+    <section id="faq" class="py-14 bg-navy-950 border-t border-gold-500/20">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-8">
+                <span class="text-gold-400 font-bold uppercase text-xs tracking-widest">Informasi & Kebijakan Layanan</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-white mt-1">PERTANYAAN YANG SERING DIAJUKAN (FAQ)</h2>
+                <p class="text-slate-400 text-xs mt-1">Klik pertanyaan di bawah untuk melihat jawaban lengkap</p>
+                <div class="w-16 h-1 bg-gold-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <!-- Filter Kategori FAQ -->
+            <div class="flex flex-wrap justify-center gap-2 mb-6 text-xs font-bold">
+                <button type="button" onclick="filterFAQ('all', this)" class="faq-tab bg-gold-500 text-navy-950 px-4 py-2 rounded-full transition">Semua Topik</button>
+                <button type="button" onclick="filterFAQ('jadwal', this)" class="faq-tab bg-navy-900 text-slate-300 border border-slate-800 hover:border-gold-500/40 px-4 py-2 rounded-full transition">Jadwal & Kursi</button>
+                <button type="button" onclick="filterFAQ('bagasi', this)" class="faq-tab bg-navy-900 text-slate-300 border border-slate-800 hover:border-gold-500/40 px-4 py-2 rounded-full transition">Aturan Bagasi</button>
+                <button type="button" onclick="filterFAQ('pembayaran', this)" class="faq-tab bg-navy-900 text-slate-300 border border-slate-800 hover:border-gold-500/40 px-4 py-2 rounded-full transition">DP & Pembatalan</button>
+                <button type="button" onclick="filterFAQ('carter', this)" class="faq-tab bg-navy-900 text-slate-300 border border-slate-800 hover:border-gold-500/40 px-4 py-2 rounded-full transition">Carter & Paket</button>
+            </div>
+
+            <div class="space-y-3 text-xs md:text-sm" id="faqList">
+                <!-- JADWAL & PEMESANAN -->
+                <details data-category="jadwal" open class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>1. Kapan saja jadwal keberangkatan travel reguler di EL FAZZA TRANS?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Kami melayani keberangkatan setiap hari dengan 4 pilihan sesi waktu utama: <strong>Pagi (08.00 – 10.00 WIB)</strong>, <strong>Siang (13.00 – 15.00 WIB)</strong>, <strong>Sore (16.00 – 18.00 WIB)</strong>, dan <strong>Malam (19.00 – 21.00 WIB)</strong>. Jam tersebut merupakan estimasi penjemputan awal sesuai urutan rute alamat penumpang, dan 100% pasti berangkat tanpa oper-oper kendaraan.
+                    </div>
+                </details>
+
+                <details data-category="jadwal" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>2. Sebaiknya pesan tiket berapa hari sebelum keberangkatan?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Untuk hari biasa, pemesanan disarankan minimal <strong>H-1</strong> sebelum keberangkatan agar Anda lebih leluasa memilih posisi kursi. Khusus akhir pekan, libur panjang, atau musim mudik Lebaran, sebaiknya booking <strong>H-3 hingga H-7</strong>. Untuk kebutuhan mendadak hari H, silakan langsung hubungi WhatsApp admin untuk pengecekan sisa kursi.
+                    </div>
+                </details>
+
+                <details data-category="jadwal" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>3. Apakah saya bisa memilih posisi nomor kursi sendiri & sistemnya door-to-door?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Ya, benar. Sistem kami <strong>Door-to-Door</strong> (dijemput langsung di rumah dan diantar sampai alamat tujuan). Anda juga bebas memilih posisi nomor kursi (Depan samping driver, Baris 2 Kiri/Kanan, atau Baris 3 Kiri/Kanan) melalui formulir pemesanan di atas selama kursi masih tersedia.
+                    </div>
+                </details>
+
+                <details data-category="jadwal" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>4. Bagaimana saya tahu kapan driver akan tiba di lokasi penjemputan?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Tim operasional atau driver kami akan menghubungi Anda via WhatsApp/telepon sekitar <strong>30–60 menit sebelum tiba</strong> di titik jemput. Anda juga dapat mengirimkan fitur <em>Share Location</em> WhatsApp kepada admin agar driver lebih akurat menuju rumah Anda.
+                    </div>
+                </details>
+
+                <!-- BAGASI -->
+                <details data-category="bagasi" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>5. Berapa batas maksimal barang bawaan (bagasi) untuk penumpang travel reguler?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Setiap penumpang mendapatkan fasilitas bagasi gratis maksimal <strong>1 koper ukuran sedang (maks. 20 inci) + 1 tas ransel/jinjing kecil</strong> agar kabin tetap nyaman dan seluruh penumpang memperoleh ruang bagasi yang adil.
+                    </div>
+                </details>
+
+                <details data-category="bagasi" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>6. Bagaimana jika membawa barang berlebih atau barang berbau menyengat?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Jika membawa kardus besar atau koper berlebih, mohon konfirmasi ke admin saat pemesanan (dikenakan biaya tambahan sesuai dimensi barang, atau disarankan mengambil layanan <strong>Carter Mobil</strong>). Demi kenyamanan kabin ber-AC, penumpang <strong>tidak diperkenankan</strong> membawa hewan peliharaan, durian, ikan asin terbuka, atau barang berbau menyengat serta barang terlarang lainnya.
+                    </div>
+                </details>
+
+                <!-- PEMBAYARAN & PEMBATALAN -->
+                <details data-category="pembayaran" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>7. Ke rekening atas nama siapa pembayaran DP dilakukan, dan bisakah pelunasan saat dijemput?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Untuk mengamankan jadwal dan mengunci kursi, pemesanan memerlukan <strong>DP (Tanda Jadi)</strong> yang hanya ditransfer ke rekening resmi owner atas nama <strong>MOCHAMAD HARIS MUNAWIR</strong> (Bank Mandiri <code>18-000-11-555-648</code> atau DANA/GoPay <code>085-8691-3333-2</code>). Pelunasan sisa pembayaran dapat dilakukan tunai kepada driver saat penjemputan atau transfer sebelum keberangkatan.
+                    </div>
+                </details>
+
+                <details data-category="pembayaran" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>8. Bagaimana kebijakan perubahan jadwal (Reschedule) dan pembatalan (Cancel)?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        <strong>Reschedule gratis</strong> jika dikonfirmasi maksimal <strong>6 jam sebelum jadwal penjemputan</strong> (selama kursi/unit pengganti tersedia). Pembatalan maksimal <strong>24 jam sebelumnya</strong> memungkinkan DP dialihkan ke jadwal lain atau dikembalikan sesuai ketentuan. Pembatalan mendadak kurang dari <strong>6 jam sebelum berangkat</strong> menyebabkan DP hangus sebagai kompensasi operasional armada.
+                    </div>
+                </details>
+
+                <!-- CARTER & PAKET -->
+                <details data-category="carter" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>9. Apa perbedaan Travel Reguler dengan Carter Mobil, dan apakah harga carter sudah All-In?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        <strong>Travel Reguler</strong> dihitung per kursi dan digabung penumpang lain searah, sedangkan <strong>Carter Mobil</strong> adalah sewa 1 unit penuh (privat, jam berangkat bebas). Untuk Carter Mobil tersedia pilihan paket <strong>All-In</strong> (unit + driver + BBM + tol) maupun paket <strong>Mobil + Driver</strong> (BBM, tol, parkir ditanggung penyewa) yang rinciannya dijelaskan transparan di awal.
+                    </div>
+                </details>
+
+                <details data-category="carter" class="faq-item bg-navy-900 rounded-2xl border border-slate-800 hover:border-gold-500/30 transition overflow-hidden">
+                    <summary class="p-5 font-bold text-gold-300 text-sm md:text-base flex justify-between items-center cursor-pointer select-none">
+                        <span>10. Apakah melayani sewa lepas kunci, dan berapa lama pengiriman Paket Kilat?</span>
+                        <i class="fas fa-chevron-down text-gold-400 text-xs faq-chevron transition-transform"></i>
+                    </summary>
+                    <div class="px-5 pb-5 text-slate-300 leading-relaxed border-t border-slate-800/70 pt-3">
+                        Saat ini seluruh layanan <strong>EL FAZZA TRANS</strong> dilayani <strong>bersama driver profesional kami</strong> demi menjaga keamanan unit, ketepatan rute, serta kenyamanan Anda agar tidak kelelahan menyetir jarak jauh. Sementara itu, layanan <strong>Paket Kilat</strong> dikirim langsung bersama armada travel hari itu juga sehingga tiba di hari yang sama (<em>same day</em>) atau keesokan paginya.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER & PETA LOKASI POOL ==================== -->
+    <footer class="bg-navy-950 text-slate-400 py-12 border-t border-gold-500/30">
+        <div class="container mx-auto px-4 max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5">
+                <h3 class="text-2xl font-black text-white mb-2">EL FAZZA <span class="gold-gradient-text">TRANS</span></h3>
+                <p class="text-xs leading-relaxed mb-4">
+                    Perusahaan jasa transportasi darat resmi yang melayani Travel Door-to-Door, Carter Drop/PP, Paket Wisata Rombongan, dan Pengiriman Paket Kilat 24 Jam dari Cilacap ke berbagai kota di Pulau Jawa & Bali.
+                </p>
+                <div class="space-y-2 text-xs font-bold text-white mb-5">
+                    <p><i class="fab fa-whatsapp text-emerald-400 mr-2 w-4"></i>0858-6913-3332 (Layanan 24 Jam)</p>
+                    <p><i class="fas fa-user-shield text-gold-400 mr-2 w-4"></i>Owner: Mochamad Haris Munawir</p>
+                    <p><i class="fas fa-globe text-gold-400 mr-2 w-4"></i>https://elfazzatrans.com</p>
+                </div>
+                <a href="https://wa.me/6285869133332?text=Halo%20EL%20FAZZA%20TRANS,%20saya%20ingin%20konsultasi%20perjalanan" target="_blank" class="inline-flex items-center gap-2 gold-btn text-navy-950 text-xs font-extrabold px-5 py-3 rounded-xl transition">
+                    <i class="fab fa-whatsapp text-base"></i> Hubungi Admin Sekarang
+                </a>
+            </div>
+
+            <div class="lg:col-span-7 bg-navy-900 p-5 rounded-2xl border border-gold-500/25">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                    <div>
+                        <h4 class="font-bold text-sm text-gold-400 uppercase tracking-wider"><i class="fas fa-map-marker-alt mr-2"></i>Kantor Pusat & Pool Resmi</h4>
+                        <p class="text-xs text-slate-300 mt-1">
+                            Dusun Gunung Nangka, Desa Gentasari, RT.08/05, Kec. Kroya, Kab. Cilacap, Jawa Tengah 53282
+                        </p>
+                    </div>
+                    <a href="https://maps.app.goo.gl/qvgHvn9vFZwDgewa9" target="_blank" class="shrink-0 text-xs font-bold text-gold-300 hover:text-white underline">
+                        Buka Google Maps <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+                <!-- Google Maps Embed Pool Gentasari Kroya Cilacap -->
+                <div class="rounded-xl overflow-hidden border border-slate-800 h-44">
+                    <iframe 
+                        src="https://www.google.com/maps?q=EL+FAZZA+TRANS+Gentasari+Kroya+Cilacap&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi Pool Resmi EL FAZZA TRANS">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-slate-900 mt-10 pt-5 text-center text-slate-500 text-xs">
+            &copy; 2026 EL FAZZA TRANS. All Rights Reserved.
         </div>
     </footer>
 
+    <!-- SCRIPT FORM TO WHATSAPP, AUTO-FILL ROUTE/ARMADA, COPY REKENING & FILTER FAQ -->
     <script>
         function setTujuan(kota) {
             document.getElementById('tujuan_spesifik').value = kota;
@@ -826,7 +1176,26 @@
                 status.classList.remove('hidden');
                 setTimeout(() => {
                     status.classList.add('hidden');
-                }, 2200);
+                }, 2500);
+            });
+        }
+
+        function filterFAQ(kategori, btn) {
+            // Update tampilan tombol tab
+            document.querySelectorAll('.faq-tab').forEach(tab => {
+                tab.classList.remove('bg-gold-500', 'text-navy-950');
+                tab.classList.add('bg-navy-900', 'text-slate-300', 'border', 'border-slate-800');
+            });
+            btn.classList.remove('bg-navy-900', 'text-slate-300', 'border', 'border-slate-800');
+            btn.classList.add('bg-gold-500', 'text-navy-950');
+
+            // Filter item FAQ
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (kategori === 'all' || item.getAttribute('data-category') === kategori) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
             });
         }
 
@@ -850,18 +1219,18 @@
             });
             const kursiTeks = kursiPilihan.length > 0 ? kursiPilihan.join(', ') : 'Bebas';
 
-            const pesan = `Halo EL FAZZA TRANS, saya mau pesan via Website:%0A%0A` +
+            const pesan = `Halo EL FAZZA TRANS, saya mau booking VIP via Website:%0A%0A` +
                           `*Nama Pemesan:* ${nama}%0A` +
                           `*No. WA / HP:* ${nohp}%0A` +
-                          `*Jenis Layanan:* ${layanan}%0A` +
-                          `*Titik Jemput:* ${jemput}%0A` +
-                          `*Tujuan:* ${tujuan}%0A` +
+                          `*Jenis Layanan:* ${layanan}%0A%0A` +
+                          `*📍 Alamat Penjemputan:*%0A${jemput}%0A%0A` +
+                          `*🎯 Alamat Tujuan:*%0A${tujuan}%0A%0A` +
                           `*Tanggal Berangkat:* ${tanggal}%0A` +
-                          `*Sesi Jam:* ${jam}%0A` +
+                          `*Jam:* ${jam}%0A` +
                           `*Pilihan Armada:* ${armada}%0A` +
                           `*Posisi Kursi:* ${kursiTeks}%0A` +
-                          `*Jumlah:* ${jumlah}%0A%0A` +
-                          `Mohon konfirmasi ketersediaan & rincian pembayaran DP ke Rekening Resmi Owner (MOCHAMAD HARIS MUNAWIR). Terima kasih!`;
+                          `*Jumlah Penumpang/Paket:* ${jumlah}%0A%0A` +
+                          `Mohon konfirmasi ketersediaan kursi & rincian pembayaran DP ke Rekening Owner (MOCHAMAD HARIS MUNAWIR). Terima kasih!`;
 
             window.open(`https://wa.me/6285869133332?text=${pesan}`, '_blank');
         }
